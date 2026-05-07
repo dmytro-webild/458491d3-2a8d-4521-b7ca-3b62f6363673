@@ -96,7 +96,7 @@ export default function LandingPage() {
           title: "Strategic Branding",          description: "Crafting premium visual identities that resonate deeply.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-view-puzzle-pieces_23-2150499258.jpg",          imageAlt: "social media network 3d"},
       ]}
       title="Our Specialized Agency Services"
-      description="Premium digital solutions tailored to amplify your brand's market reach."
+      description="Our services are engineered to drive measurable revenue growth and secure a dominant share of your target market."
     />
   </div>
 
