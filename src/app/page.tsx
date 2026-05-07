@@ -38,7 +38,6 @@ export default function LandingPage() {
         {
           name: "Contact",          id: "contact"},
       ]}
-      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DNxWvYUjMXozk33HxRRV2MdXwq/uploaded-1778136708511-tet58woo.png"
       brandName="KishDigital"
     />
   </div>
